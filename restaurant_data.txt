@@ -1,0 +1,38 @@
+[INFO]
+name = Haveli Restaurant
+address = Main Boulevard (sample address), Pakistan
+phone = 0300-0000000 (sample)
+opening_hour = 0
+closing_hour = 24
+timezone = Asia/Karachi
+tax_rate = 0.16
+delivery_fee = 200
+total_tables = 10
+seats_per_table = 4
+
+[MENU]
+Starters | Chicken Corn Soup | 350
+Starters | Vegetable Samosa (4 pcs) | 250
+Starters | Chicken Wings (6 pcs) | 650
+BBQ | Chicken Tikka | 550
+BBQ | Seekh Kabab (4 pcs) | 800
+BBQ | Malai Boti | 850
+Main Course | Chicken Karahi (half) | 1200
+Main Course | Mutton Karahi (half) | 2200
+Main Course | Chicken Biryani | 450
+Main Course | Daal Makhani | 500
+Breads | Roti | 30
+Breads | Plain Naan | 60
+Breads | Garlic Naan | 150
+Desserts | Gulab Jamun (2 pcs) | 200
+Desserts | Kheer | 250
+Drinks | Soft Drink | 120
+Drinks | Mint Margarita | 300
+Drinks | Lassi | 250
+Drinks | Doodh Patti Chai | 150
+
+[FAQ]
+Parking: Free parking is available.
+Payment: Cash and card are accepted.
+Halal: All food is halal.
+Home delivery: Available during opening hours.
