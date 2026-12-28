@@ -1,0 +1,3 @@
+google-genai>=1.0,<3
+gradio>=5
+tzdata

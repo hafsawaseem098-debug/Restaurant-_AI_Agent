@@ -1,0 +1,2 @@
+order_id,created_at,name,phone,order_type,address,items,subtotal,tax,delivery_fee,grand_total
+HV-SAMPLE,2026-01-01 13:00,Sample Customer,0000-0000000,takeaway,,2 x Chicken Biryani; 1 x Lassi,1150,184,0,1334

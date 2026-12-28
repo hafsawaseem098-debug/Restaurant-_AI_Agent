@@ -1,0 +1,2 @@
+complaint_id,created_at,name,phone,order_id,complaint,status
+CP-SAMPLE,2026-01-01 14:00,Sample Customer,0000-0000000,HV-SAMPLE,Sample complaint: food arrived late,open

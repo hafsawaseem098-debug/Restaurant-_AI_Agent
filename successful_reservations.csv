@@ -1,0 +1,2 @@
+reservation_id,created_at,name,phone,date,time,guests,tables,status
+RS-SAMPLE,2026-01-01 13:05,Sample Customer,0000-0000000,2026-01-02,20:00,4,1,confirmed
